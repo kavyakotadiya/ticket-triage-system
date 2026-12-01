@@ -1,0 +1,50 @@
+{
+    "baseline": {
+        "checkpoint": "checkpoints/baseline_epoch14.pt",
+        "metrics": {
+            "category": {
+                "accuracy": 0.36474908200734396,
+                "macro_f1": 0.20788451214354212,
+                "weighted_f1": 0.290879226795127
+            },
+            "priority": {
+                "accuracy": 0.4569563443492452,
+                "macro_f1": 0.33434470121051735,
+                "weighted_f1": 0.40099735908240075
+            },
+            "n_predictions": 2451,
+            "checkpoint_epoch": 14,
+            "model_eval_mode": true,
+            "device": "cpu"
+        }
+    },
+    "improved": {
+        "checkpoint": "checkpoints/best_model.pt",
+        "metrics": {
+            "category": {
+                "accuracy": 0.32109343125254997,
+                "macro_f1": 0.3380540275557195,
+                "weighted_f1": 0.30225158823515313
+            },
+            "priority": {
+                "accuracy": 0.4300285597715218,
+                "macro_f1": 0.42715162243519095,
+                "weighted_f1": 0.4337523242657926
+            },
+            "n_predictions": 2451,
+            "checkpoint_epoch": 16,
+            "model_eval_mode": true,
+            "device": "cpu"
+        }
+    },
+    "delta": {
+        "category_accuracy": -0.043655650754793995,
+        "category_macro_f1": 0.1301695154121774,
+        "category_weighted_f1": 0.011372361440026124,
+        "priority_accuracy": -0.02692778457772338,
+        "priority_macro_f1": 0.0928069212246736,
+        "priority_weighted_f1": 0.032754965183391826
+    },
+    "step10_improved_majority": true,
+    "best_checkpoint": "checkpoints/best_model.pt"
+}

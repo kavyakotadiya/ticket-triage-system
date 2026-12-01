@@ -1,0 +1,297 @@
+{
+    "checkpoint_metadata": {
+        "epoch": 16,
+        "val_loss": 2.808628698448082,
+        "val_category_accuracy": 0.3134825700615174,
+        "val_priority_accuracy": 0.4235944976076555
+    },
+    "test_sample_count": 2451,
+    "category_metrics": {
+        "accuracy": 0.32109343125254997,
+        "macro_precision": 0.3522227171714532,
+        "macro_recall": 0.39712951222052223,
+        "macro_f1": 0.3380540275557195,
+        "weighted_precision": 0.4067191893563984,
+        "weighted_recall": 0.32109343125254997,
+        "weighted_f1": 0.30225158823515313
+    },
+    "priority_metrics": {
+        "accuracy": 0.4300285597715218,
+        "macro_precision": 0.447015220352513,
+        "macro_recall": 0.45569242854111597,
+        "macro_f1": 0.42715162243519095,
+        "weighted_precision": 0.4778049799094391,
+        "weighted_recall": 0.4300285597715218,
+        "weighted_f1": 0.4337523242657926
+    },
+    "per_class_category": {
+        "Technical Support": {
+            "precision": 0.5454545454545454,
+            "recall": 0.10985915492957747,
+            "f1-score": 0.182883939038687,
+            "support": 710.0
+        },
+        "Product Support": {
+            "precision": 0.336283185840708,
+            "recall": 0.1648590021691974,
+            "f1-score": 0.22125181950509462,
+            "support": 461.0
+        },
+        "Customer Service": {
+            "precision": 0.24921135646687698,
+            "recall": 0.4376731301939058,
+            "f1-score": 0.31758793969849247,
+            "support": 361.0
+        },
+        "IT Support": {
+            "precision": 0.22205882352941175,
+            "recall": 0.5171232876712328,
+            "f1-score": 0.31069958847736623,
+            "support": 292.0
+        },
+        "Billing and Payments": {
+            "precision": 0.7581395348837209,
+            "recall": 0.6820083682008368,
+            "f1-score": 0.7180616740088106,
+            "support": 239.0
+        },
+        "Returns and Exchanges": {
+            "precision": 0.2808988764044944,
+            "recall": 0.2032520325203252,
+            "f1-score": 0.2358490566037736,
+            "support": 123.0
+        },
+        "Service Outages and Maintenance": {
+            "precision": 0.5,
+            "recall": 0.71,
+            "f1-score": 0.5867768595041323,
+            "support": 100.0
+        },
+        "Sales and Pre-Sales": {
+            "precision": 0.18232044198895028,
+            "recall": 0.42857142857142855,
+            "f1-score": 0.2558139534883721,
+            "support": 77.0
+        },
+        "Human Resources": {
+            "precision": 0.24096385542168675,
+            "recall": 0.38461538461538464,
+            "f1-score": 0.2962962962962963,
+            "support": 52.0
+        },
+        "General Inquiry": {
+            "precision": 0.20689655172413793,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.2553191489361702,
+            "support": 36.0
+        },
+        "accuracy": 0.32109343125254997,
+        "macro avg": {
+            "precision": 0.3522227171714532,
+            "recall": 0.39712951222052223,
+            "f1-score": 0.3380540275557195,
+            "support": 2451.0
+        },
+        "weighted avg": {
+            "precision": 0.4067191893563984,
+            "recall": 0.32109343125254997,
+            "f1-score": 0.30225158823515313,
+            "support": 2451.0
+        }
+    },
+    "per_class_priority": {
+        "low": {
+            "precision": 0.2852852852852853,
+            "recall": 0.57,
+            "f1-score": 0.3802535023348899,
+            "support": 500.0
+        },
+        "medium": {
+            "precision": 0.5141955835962145,
+            "recall": 0.31712062256809337,
+            "f1-score": 0.39229843561973526,
+            "support": 1028.0
+        },
+        "high": {
+            "precision": 0.5415647921760391,
+            "recall": 0.4799566630552546,
+            "f1-score": 0.5089029293509477,
+            "support": 923.0
+        },
+        "accuracy": 0.4300285597715218,
+        "macro avg": {
+            "precision": 0.447015220352513,
+            "recall": 0.45569242854111597,
+            "f1-score": 0.42715162243519095,
+            "support": 2451.0
+        },
+        "weighted avg": {
+            "precision": 0.4778049799094391,
+            "recall": 0.4300285597715218,
+            "f1-score": 0.4337523242657926,
+            "support": 2451.0
+        }
+    },
+    "category_confusion_matrix": [
+        [
+            78,
+            82,
+            163,
+            272,
+            13,
+            15,
+            25,
+            32,
+            14,
+            16
+        ],
+        [
+            32,
+            76,
+            132,
+            116,
+            12,
+            14,
+            8,
+            46,
+            14,
+            11
+        ],
+        [
+            7,
+            29,
+            158,
+            70,
+            14,
+            17,
+            10,
+            33,
+            17,
+            6
+        ],
+        [
+            17,
+            16,
+            53,
+            151,
+            5,
+            8,
+            19,
+            13,
+            5,
+            5
+        ],
+        [
+            2,
+            2,
+            38,
+            12,
+            163,
+            5,
+            3,
+            9,
+            3,
+            2
+        ],
+        [
+            2,
+            12,
+            37,
+            20,
+            3,
+            25,
+            4,
+            11,
+            4,
+            5
+        ],
+        [
+            1,
+            1,
+            7,
+            17,
+            0,
+            0,
+            71,
+            3,
+            0,
+            0
+        ],
+        [
+            0,
+            4,
+            24,
+            5,
+            3,
+            2,
+            1,
+            33,
+            4,
+            1
+        ],
+        [
+            1,
+            2,
+            10,
+            14,
+            2,
+            1,
+            1,
+            1,
+            20,
+            0
+        ],
+        [
+            3,
+            2,
+            12,
+            3,
+            0,
+            2,
+            0,
+            0,
+            2,
+            12
+        ]
+    ],
+    "priority_confusion_matrix": [
+        [
+            285,
+            109,
+            106
+        ],
+        [
+            433,
+            326,
+            269
+        ],
+        [
+            281,
+            199,
+            443
+        ]
+    ],
+    "class_mappings": {
+        "category": {
+            "Technical Support": 0,
+            "Product Support": 1,
+            "Customer Service": 2,
+            "IT Support": 3,
+            "Billing and Payments": 4,
+            "Returns and Exchanges": 5,
+            "Service Outages and Maintenance": 6,
+            "Sales and Pre-Sales": 7,
+            "Human Resources": 8,
+            "General Inquiry": 9
+        },
+        "priority": {
+            "low": 0,
+            "medium": 1,
+            "high": 2
+        }
+    },
+    "evaluation_config": {
+        "max_seq_len": 100,
+        "batch_size": 32
+    }
+}
